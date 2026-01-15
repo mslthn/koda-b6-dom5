@@ -1,43 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <nav>
-            <div class="logo">LOOGO</div>
-            <ul>
-                <li>
-                    <a href="#">Home</a>
-                </li>
-                <li>
-                    <a href="#">All sports</a>
-                </li>
-                <li>
-                    <a href="#">Live TV</a>
-                </li>
-                <li>
-                    <a href="#">Schedule</a>
-                </li>
-            </ul>
-        </nav>
-        <nav>
-            <ul>
-                <li><a href="#"><img class="search" src="img/search.png" alt=""></a></li>
-                <li><a class="login" href="#">Log in</a></li>
-                <li><a class="getstart" href="#">Get started</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div>
+        <div class="menu" id="menu">
+            <img src="img/more.png" alt="">
+        </div>
+        <div class="logo">LOOGO</div>
+        <header id="header" class="hidden">
+            <nav>
+                <!-- <div class="logo">LOOGO</div> -->
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">All sports</a>
+                    </li>
+                    <li>
+                        <a href="#">Live TV</a>
+                    </li>
+                    <li>
+                        <a href="#">Schedule</a>
+                    </li>
+                </ul>
+            </nav>
+            <nav>
+                <ul>
+                    <li><a href="#"><img class="search" src="img/search.png" alt=""></a></li>
+                    <li><a class="login" href="#">Log in</a></li>
+                    <li><a class="getstart" href="#">Get started</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
     <div>
         <div>
             <div>
                 <h1>Football on LOOGO</h1>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis est iste quidem dignissimos minima expedita.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reiciendis est iste quidem dignissimos
+                    minima expedita.</p>
                 <p>Sign up</p>
             </div>
             <div>
@@ -55,5 +64,14 @@
             </ul>
         </div>
     </div>
+    <script>
+        const hamenu = document.getElementById("menu")
+        const head = document.getElementById("header")
+
+        hamenu.addEventListener(("click"), () => {
+            head.classList.toggle("hidden")
+        })
+    </script>
 </body>
+
 </html>
